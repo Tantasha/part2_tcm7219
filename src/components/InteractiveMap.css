@@ -1,0 +1,220 @@
+/*
+
+Student Name: Myobin (Tasha) Kim
+Student ID: 17978962
+
+Style for Interactive Taxi Map
+
+*/
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+/* Page */
+
+body {
+	font-family: 'Segoe UI', system-ui, sans-serif;
+	background: linear-gradient(to bottom, #fff7c5, #f4ae52);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	min-height: 100vh;
+	padding: 32px 16px 48px;
+}
+
+/* Main container */
+
+.interactive-map {
+	max-width: 1000px;
+	margin: 0 auto;
+	background: #faf3e1;
+	border-radius: 16px;
+	padding: 36px 40px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+}
+
+/* Header */
+
+.map-header {
+	text-align: center;
+	margin-bottom: 28px;
+}
+
+.map-header h2 {
+	font-size: 32px;
+	font-weight: 800;
+	color: #0d1a63;
+	margin-bottom: 8px;
+}
+
+.map-header p {
+	font-size: 15px;
+	color: #4a5568;
+}
+
+/* Message box */
+
+.message-box {
+	background: #fffdeb;
+	border: 1px solid #d97a2b;
+	border-radius: 8px;
+	padding: 12px 16px;
+	font-size: 15px;
+	color: #d53e0f;
+	margin-bottom: 20px;
+}
+
+/* Layout */
+
+.map-layout {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 24px;
+	align-items: start;
+}
+
+/* Map card */
+
+.map-card {
+	background: #ffedce;
+	border: 3px solid #f8de22;
+	border-radius: 12px;
+	padding: 16px;
+}
+
+/* Leaflet map */
+
+.leaflet-map {
+	width: 100%;
+	height: 500px;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+/* Sidebar */
+
+.map-sidebar {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+/* Cards */
+
+.sidebar-card {
+	background: #fffdeb;
+	border: 1px solid #d97a2b;
+	border-radius: 10px;
+	padding: 20px;
+}
+
+.sidebar-card h3 {
+	font-size: 20px;
+	color: #0d1a63;
+	margin-bottom: 18px;
+}
+
+/* Route details */
+
+.route-detail {
+	margin-bottom: 18px;
+}
+
+.route-detail label {
+	display: block;
+	font-size: 14px;
+	font-weight: 700;
+	color: #4a5568;
+	margin-bottom: 5px;
+}
+
+.route-detail p {
+	font-size: 15px;
+	color: #1a202c;
+}
+
+/* Buttons */
+
+.button-group {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+/* All buttons */
+
+button {
+	width: 100%;
+	border: none;
+	border-radius: 5px;
+	padding: 14px;
+	font-size: 15px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background 0.15s;
+}
+
+/* Primary button */
+
+.primary-button {
+	background: #f6a623;
+	color: #1a202c;
+}
+
+.primary-button:hover {
+	background: #f8c463;
+}
+
+/* Secondary button */
+
+.secondary-button {
+	background: #6eadbc;
+	color: white;
+}
+
+.secondary-button:hover {
+	background: #89c2cf;
+}
+
+/* Clear button */
+
+.history-button {
+	background: #0d1a63;
+	color: white;
+}
+
+.history-button:hover {
+	background: #1b2c8c;
+}
+
+/* Popup styling */
+
+.leaflet-popup-content-wrapper {
+	border-radius: 10px;
+	font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+	.interactive-map {
+		padding: 24px 20px;
+	}
+
+	.map-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.leaflet-map {
+		height: 400px;
+	}
+
+	.map-header h2 {
+		font-size: 26px;
+	}
+}

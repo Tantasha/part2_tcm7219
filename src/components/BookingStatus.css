@@ -1,0 +1,133 @@
+/*
+Student Name: Myobin (Tasha) Kim
+Student ID: 17978962
+
+Style for Booking Status Tracker
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page */
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(to bottom, #fff7c5, #f4ae52);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: 32px 16px 48px;
+}
+
+/* Main container */
+
+.booking-status {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #faf3e1;
+  border-radius: 16px;
+  padding: 36px 40px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+
+.status-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.status-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0d1a63;
+  margin-bottom: 8px;
+}
+
+.status-header p {
+  font-size: 15px;
+  color: #4a5568;
+}
+
+/* Booking list */
+
+.status-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+/* Booking card */
+
+.status-card {
+  background: #fffdeb;
+  border: 1px solid #d97a2b;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* Booking heading */
+
+.status-card h3 {
+  font-size: 20px;
+  color: #0d1a63;
+  margin-bottom: 14px;
+}
+
+/* Booking text */
+
+.status-card p {
+  font-size: 15px;
+  color: #1a202c;
+  margin-bottom: 10px;
+}
+
+/* Status boxes */
+
+.assigned,
+.ontheway,
+.completed {
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 14px;
+}
+
+/* Driver assigned */
+
+.assigned {
+  background: #fff3cd;
+  color: #856404;
+}
+
+/* On the way */
+
+.ontheway {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Completed */
+
+.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .booking-status {
+    padding: 24px 20px;
+  }
+
+  .status-header h2 {
+    font-size: 26px;
+  }
+}

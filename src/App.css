@@ -1,0 +1,35 @@
+/*
+Student Name: Myobin (Tasha) Kim
+Student ID: 17978962
+
+This styles the App.tsx
+*/
+
+.tab-menu {
+  max-width: 1000px;
+  margin: 0 auto 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.tab-button {
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #fffdeb;
+  color: #0d1a63;
+  border: 1px solid #d97a2b;
+}
+
+.tab-button:hover {
+  background: #f8c463;
+}
+
+.tab-button.active {
+  background: #f6a623;
+  color: #1a202c;
+}

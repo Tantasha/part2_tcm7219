@@ -1,0 +1,132 @@
+/*
+Student Name: Myobin (Tasha) Kim
+Student ID: 17978962
+
+Style for Payment Request
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(to bottom, #fff7c5, #f4ae52);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: 32px 16px 48px;
+}
+
+/* Main container */
+
+.payment-request {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #faf3e1;
+  border-radius: 16px;
+  padding: 36px 40px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+
+.payment-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.payment-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0d1a63;
+  margin-bottom: 8px;
+}
+
+.payment-header p {
+  font-size: 15px;
+  color: #4a5568;
+}
+
+/* Message */
+
+.message-box {
+  background: #fffdeb;
+  border: 1px solid #d97a2b;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 15px;
+  color: #d53e0f;
+  margin-bottom: 20px;
+}
+
+/* Form */
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Labels */
+
+label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4a5568;
+}
+
+/* Inputs */
+
+input,
+select {
+  width: 100%;
+  border: 3px solid #f8de22;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  background: #ffedce;
+}
+
+/* Focus effect */
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #ff9d23;
+  background: white;
+}
+
+/* Button */
+
+.primary-button {
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #f6a623;
+  color: #1a202c;
+  transition: background 0.15s;
+}
+
+.primary-button:hover {
+  background: #f8c463;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .payment-request {
+    padding: 24px 20px;
+  }
+
+  .payment-header h2 {
+    font-size: 26px;
+  }
+}
